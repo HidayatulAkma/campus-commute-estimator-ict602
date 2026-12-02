@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_primary">#0D6960</color>
+    <color name="teal_dark">#084D46</color>
+    <color name="teal_soft_bg">#DDF0EC</color>
+    <color name="screen_bg">#F4F7F6</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="inner_tile_bg">#F2F6F5</color>
+    <color name="border_gray">#DCE3E1</color>
+    <color name="text_primary">#132220</color>
+    <color name="text_secondary">#5E6E6B</color>
+    <color name="badge_amber_bg">#FDF3D7</color>
+    <color name="badge_amber_dot">#E3A008</color>
+    <color name="badge_amber_text">#7A5400</color>
+</resources>
